@@ -4,7 +4,7 @@
 
 [![Storybook](https://cdn.jsdelivr.net/gh/storybookjs/brand@main/badge/badge-storybook.svg)](https://lh5818181.github.io/github-design-system/)
 ![CI/CD](https://github.com/lh5818181/github-design-system/actions/workflows/storybook.yml/badge.svg)
-![Jest Tests](https://img.shields.io/badge/tests-100%25-brightgreen)
+![Jest Tests](https://img.shields.io/badge/tests-passing-brightgreen)
 
 ## 📖 Sobre o Projeto
 
@@ -69,7 +69,7 @@ Este repositório passou por uma refatoração técnica profunda em Dezembro de 
 | Área | Melhoria Implementada |
 | :--- | :--- |
 | **Estabilidade** | Downgrade estratégico para **Storybook v8.6.14** para resolver conflitos críticos com o Vite. |
-| **Qualidade** | Implementação de **100% de cobertura de testes** (Jest) para componentes core como `Dropdown`, `Tabs` e `Pagination`. |
+| **Qualidade** | Testes unitários (Jest) para os componentes core `Dropdown`, `Tabs` e `Pagination` — 10 testes passando, com cobertura de linhas de 85–100% por componente. |
 | **Documentação** | Criação de uma `Introduction.mdx` moderna e migração para **Autodocs**, eliminando arquivos `.stories.mdx` legados. |
 | **DevOps** | Configuração de Pipeline de CI/CD para build e deploy automático a cada push na `main`. |
 
